@@ -247,10 +247,6 @@ function App() {
     setBooks(getBooks());
   }
 
-  const planningBooks = books.filter((book) => book.status === 'planned');
-
-
-
   return (
     <div className="app-shell">
       <header className="app-header">

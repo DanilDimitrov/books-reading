@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { type Book, updateBook } from '../../mockApi';
+import { type Book } from '../../mockApi';
 import { Modal } from '../Modal/Modal'; 
 import { BooksRating } from '../BooksRating/BooksRating'; 
 import { Button } from '../Button/Button'; 

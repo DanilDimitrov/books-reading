@@ -9,7 +9,7 @@ export type Book = {
   status: BookStatus;
   rating?: number;
   ratingPrompted?: boolean;
-  review:string;
+  review: string;
 };
 
 export type Training = {
@@ -45,6 +45,7 @@ const sampleBooks: Book[] = [
     year: 2014,
     totalPages: 256,
     status: 'planned',
+    review: '',
   },
   {
     id: 'book-deadline',
@@ -53,6 +54,7 @@ const sampleBooks: Book[] = [
     year: 2006,
     totalPages: 288,
     status: 'planned',
+    review: '',
   },
   {
     id: 'book-team',
@@ -61,6 +63,7 @@ const sampleBooks: Book[] = [
     year: 2011,
     totalPages: 240,
     status: 'planned',
+    review: '',
   },
 ];
 
